@@ -1,0 +1,1664 @@
+{
+  "status": "OK",
+  "expectedPngCount": 21,
+  "actualPngCount": 21,
+  "allDimensionsMatch": true,
+  "allRgbWithoutAlpha": true,
+  "allSourcesUnchanged": true,
+  "allLayoutsWithoutOverlap": true,
+  "visualReview": "Prévia dos dois formatos e inspeção visual durante a criação; os resultados abaixo são verificações automáticas.",
+  "sources": [
+    {
+      "file": "cardapio-00-placa-nao-ativada.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "f613a0ff406380a68aeb4507b649948d73f8cb95936b6adaa13b2d96df847de8",
+      "selected": false
+    },
+    {
+      "file": "cardapio-01-feed.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "50adecbb326ff4e7a26f898839bd67733ac3dde564512844132ed6f1c36ebe01",
+      "selected": false
+    },
+    {
+      "file": "cardapio-02-feed-proximo.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "3ac6f02e4aabfe6e10b4fb771c0055cd4f20381ca1c089b3468c363151d93a56",
+      "selected": false
+    },
+    {
+      "file": "cardapio-03-grade.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "5b314dbf0b27e31c7ad1ed1b4d8885f19544a5cdba228952c3b1b6b5fc55d0a8",
+      "selected": false
+    },
+    {
+      "file": "cardapio-04-opcoes.png",
+      "width": 1170,
+      "height": 2397,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "94cba4a2735c8fdac59610612f35ca71434e34f4a3a7d7f9075f1e4a2c25babc",
+      "selected": false
+    },
+    {
+      "file": "cardapio-05-carrinho.png",
+      "width": 1170,
+      "height": 2397,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "7fcbfb0f0047e3381a548679c41a78fb65bcfcb06859a2a950289f3c746ccd44",
+      "selected": false
+    },
+    {
+      "file": "cardapio-06-pedido-enviado.png",
+      "width": 1170,
+      "height": 2397,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "37c4881913fd684d7633981bf285c98b7ad0e230ae9e269705e5ffc3440ac2fe",
+      "selected": false
+    },
+    {
+      "file": "cardapio-07-mesa.png",
+      "width": 1170,
+      "height": 2397,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "71296bbae9817cb66578fbfe296adef9904c68c3094ecb997fc4cc34c3ea5bfb",
+      "selected": true
+    },
+    {
+      "file": "cardapio-08-chamar-garcom.png",
+      "width": 1170,
+      "height": 2397,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "952876d9c7428d2d24443f0ee088f13821a59b353294e833bed7960d00760026",
+      "selected": true
+    },
+    {
+      "file": "painel-01-login.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "cc0dacddba7e84e9bbf35ee2a8d7c50b7447fea920029fbf8731fe3858b4a8e1",
+      "selected": false
+    },
+    {
+      "file": "painel-03-ao-vivo.png",
+      "width": 1170,
+      "height": 2397,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "2e68a981ce9d92a7c42f9c4a15fd74121b2791d9e01cba685cee6c7e5f42c109",
+      "selected": true
+    },
+    {
+      "file": "painel-04-mesas.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "756405eb0570fcd96f575ffef4a2c0b5b632a404a5bde331034c42876aa4e577",
+      "selected": false
+    },
+    {
+      "file": "painel-05-mesas-gerenciar.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "d5d94765afe44949ea7542395613ad94db1ee342b1a49e8018902982a9f3963c",
+      "selected": true
+    },
+    {
+      "file": "painel-06-cardapio.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "0c4aeae0f99b9f56fa33556fd72c1d4f668f5a23e7f1b80776034b6f8c0954a4",
+      "selected": false
+    },
+    {
+      "file": "painel-07-item.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "d96e1656edf279d9bc0d691ee52af752de4cf13946fae98d43d9879b5b7a697e",
+      "selected": false
+    },
+    {
+      "file": "painel-08-opcionais.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "54c4afd06f5e36195a691b0f1ce62cac5760a8aa069b6af7c17e77b9073aded7",
+      "selected": true
+    },
+    {
+      "file": "painel-09-placas.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "81e2bcb3bb6cbad2c6ea21ce463f11dc0d7d2ea5d18f7be2c532fe0dc6c69045",
+      "selected": false
+    },
+    {
+      "file": "painel-10-vincular-placa.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "23cab91821b3d730a116ea692bfb0c22946faa05c656fed1c7c43676fe2b98ed",
+      "selected": true
+    },
+    {
+      "file": "painel-11-equipe.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "82785ace8dbc7b2a9ec4c0abca0bfbf923df4c47c9d4ce5c87699009c9b7d69c",
+      "selected": false
+    },
+    {
+      "file": "painel-12-configuracoes.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "d58cc3a603ccf817e6333c22265614b6e26430cd96375462fef35d94353bfc08",
+      "selected": false
+    },
+    {
+      "file": "painel-13-configuracoes-plano.png",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "03cb32a6ec32ef3e55869b451463224f98653989fb77286108864dd822df92fd",
+      "selected": false
+    }
+  ],
+  "files": [
+    {
+      "file": "google-play/01-pedidos-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "202472ad4b53139c8d51b80c4dcc5ba454d37556cb38c518799148a6d46c5f3c",
+      "sourceSha256": "2e68a981ce9d92a7c42f9c4a15fd74121b2791d9e01cba685cee6c7e5f42c109",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 298,
+          "y": 616,
+          "width": 484,
+          "height": 991.578125,
+          "right": 782,
+          "bottom": 1607.578125
+        },
+        "phone": {
+          "x": 282,
+          "y": 600,
+          "width": 516,
+          "height": 1023.578125,
+          "right": 798,
+          "bottom": 1623.578125
+        },
+        "head": {
+          "x": 72,
+          "y": 230,
+          "width": 948,
+          "height": 297.671875,
+          "right": 1020,
+          "bottom": 527.671875
+        },
+        "note": {
+          "x": 72,
+          "y": 1716.5,
+          "width": 936,
+          "height": 37.5,
+          "right": 1008,
+          "bottom": 1754
+        },
+        "foot": {
+          "x": 72,
+          "y": 1811,
+          "width": 936,
+          "height": 51,
+          "right": 1008,
+          "bottom": 1862
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "right": 1080,
+          "bottom": 1920
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "google-play/02-chamados-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "a694ab921b9bce3db294bb165bac6ee246a492392e57411c10bfd088125dee46",
+      "sourceSha256": "2e68a981ce9d92a7c42f9c4a15fd74121b2791d9e01cba685cee6c7e5f42c109",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 298,
+          "y": 616,
+          "width": 484,
+          "height": 991.578125,
+          "right": 782,
+          "bottom": 1607.578125
+        },
+        "phone": {
+          "x": 282,
+          "y": 600,
+          "width": 516,
+          "height": 1023.578125,
+          "right": 798,
+          "bottom": 1623.578125
+        },
+        "head": {
+          "x": 72,
+          "y": 230,
+          "width": 948,
+          "height": 297.671875,
+          "right": 1020,
+          "bottom": 527.671875
+        },
+        "note": {
+          "x": 72,
+          "y": 1716.5,
+          "width": 936,
+          "height": 37.5,
+          "right": 1008,
+          "bottom": 1754
+        },
+        "foot": {
+          "x": 72,
+          "y": 1811,
+          "width": 936,
+          "height": 51,
+          "right": 1008,
+          "bottom": 1862
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "right": 1080,
+          "bottom": 1920
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "google-play/03-mesas-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "febb25e05791dcc79bb80d29bcd225720479636e66ed0559bd151a5fbae8bd39",
+      "sourceSha256": "d5d94765afe44949ea7542395613ad94db1ee342b1a49e8018902982a9f3963c",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 307.109375,
+          "y": 616,
+          "width": 465.78125,
+          "height": 1007.984375,
+          "right": 772.890625,
+          "bottom": 1623.984375
+        },
+        "phone": {
+          "x": 291.109375,
+          "y": 600,
+          "width": 497.78125,
+          "height": 1039.984375,
+          "right": 788.890625,
+          "bottom": 1639.984375
+        },
+        "head": {
+          "x": 72,
+          "y": 230,
+          "width": 948,
+          "height": 297.671875,
+          "right": 1020,
+          "bottom": 527.671875
+        },
+        "note": {
+          "x": 72,
+          "y": 1716.5,
+          "width": 936,
+          "height": 37.5,
+          "right": 1008,
+          "bottom": 1754
+        },
+        "foot": {
+          "x": 72,
+          "y": 1811,
+          "width": 936,
+          "height": 51,
+          "right": 1008,
+          "bottom": 1862
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "right": 1080,
+          "bottom": 1920
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2532,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "google-play/04-opcionais-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "447d48418933c6e35088781277e5859bbce7afcee37437e815da6caf1e48867d",
+      "sourceSha256": "54c4afd06f5e36195a691b0f1ce62cac5760a8aa069b6af7c17e77b9073aded7",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 307.109375,
+          "y": 616,
+          "width": 465.78125,
+          "height": 1007.984375,
+          "right": 772.890625,
+          "bottom": 1623.984375
+        },
+        "phone": {
+          "x": 291.109375,
+          "y": 600,
+          "width": 497.78125,
+          "height": 1039.984375,
+          "right": 788.890625,
+          "bottom": 1639.984375
+        },
+        "head": {
+          "x": 72,
+          "y": 230,
+          "width": 948,
+          "height": 297.671875,
+          "right": 1020,
+          "bottom": 527.671875
+        },
+        "note": {
+          "x": 72,
+          "y": 1716.5,
+          "width": 936,
+          "height": 37.5,
+          "right": 1008,
+          "bottom": 1754
+        },
+        "foot": {
+          "x": 72,
+          "y": 1811,
+          "width": 936,
+          "height": 51,
+          "right": 1008,
+          "bottom": 1862
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "right": 1080,
+          "bottom": 1920
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2532,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "google-play/05-nfc-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "dbdc2f23fcf85c95658afeded7490fd7cc799359e3da520d0559f426bfbdcf7e",
+      "sourceSha256": "23cab91821b3d730a116ea692bfb0c22946faa05c656fed1c7c43676fe2b98ed",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 307.109375,
+          "y": 616,
+          "width": 465.78125,
+          "height": 1007.984375,
+          "right": 772.890625,
+          "bottom": 1623.984375
+        },
+        "phone": {
+          "x": 291.109375,
+          "y": 600,
+          "width": 497.78125,
+          "height": 1039.984375,
+          "right": 788.890625,
+          "bottom": 1639.984375
+        },
+        "head": {
+          "x": 72,
+          "y": 230,
+          "width": 948,
+          "height": 297.671875,
+          "right": 1020,
+          "bottom": 527.671875
+        },
+        "note": {
+          "x": 72,
+          "y": 1716.5,
+          "width": 936,
+          "height": 37.5,
+          "right": 1008,
+          "bottom": 1754
+        },
+        "foot": {
+          "x": 72,
+          "y": 1811,
+          "width": 936,
+          "height": 51,
+          "right": 1008,
+          "bottom": 1862
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "right": 1080,
+          "bottom": 1920
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2532,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "google-play/06-mesa-ativada-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "2e65de21f20125dc0d07cc60de2b2b4f0fb179cf4347a09509513f727d7086d9",
+      "sourceSha256": "71296bbae9817cb66578fbfe296adef9904c68c3094ecb997fc4cc34c3ea5bfb",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 298,
+          "y": 616,
+          "width": 484,
+          "height": 991.578125,
+          "right": 782,
+          "bottom": 1607.578125
+        },
+        "phone": {
+          "x": 282,
+          "y": 600,
+          "width": 516,
+          "height": 1023.578125,
+          "right": 798,
+          "bottom": 1623.578125
+        },
+        "head": {
+          "x": 72,
+          "y": 230,
+          "width": 948,
+          "height": 297.671875,
+          "right": 1020,
+          "bottom": 527.671875
+        },
+        "note": {
+          "x": 72,
+          "y": 1716.5,
+          "width": 936,
+          "height": 37.5,
+          "right": 1008,
+          "bottom": 1754
+        },
+        "foot": {
+          "x": 72,
+          "y": 1811,
+          "width": 936,
+          "height": 51,
+          "right": 1008,
+          "bottom": 1862
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "right": 1080,
+          "bottom": 1920
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "google-play/07-cliente-navegador-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "dac3d253af2873b9f597920447c892416be865978c3e2f2b91e16a11867bd20a",
+      "sourceSha256": "952876d9c7428d2d24443f0ee088f13821a59b353294e833bed7960d00760026",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 298,
+          "y": 616,
+          "width": 484,
+          "height": 991.578125,
+          "right": 782,
+          "bottom": 1607.578125
+        },
+        "phone": {
+          "x": 282,
+          "y": 600,
+          "width": 516,
+          "height": 1023.578125,
+          "right": 798,
+          "bottom": 1623.578125
+        },
+        "head": {
+          "x": 72,
+          "y": 230,
+          "width": 948,
+          "height": 345.71875,
+          "right": 1020,
+          "bottom": 575.71875
+        },
+        "note": {
+          "x": 72,
+          "y": 1716.5,
+          "width": 936,
+          "height": 37.5,
+          "right": 1008,
+          "bottom": 1754
+        },
+        "foot": {
+          "x": 72,
+          "y": 1811,
+          "width": 936,
+          "height": 51,
+          "right": 1008,
+          "bottom": 1862
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "right": 1080,
+          "bottom": 1920
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-grande/01-pedidos-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "6a9ee55ad81ac2497407d188cd6d06c135cfc6f8ca9a1d08c0519af2c200fe8f",
+      "sourceSha256": "2e68a981ce9d92a7c42f9c4a15fd74121b2791d9e01cba685cee6c7e5f42c109",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 294.109375,
+          "y": 813.546875,
+          "width": 731.78125,
+          "height": 1499.203125,
+          "right": 1025.890625,
+          "bottom": 2312.75
+        },
+        "phone": {
+          "x": 275,
+          "y": 794.4375,
+          "width": 770,
+          "height": 1537.421875,
+          "right": 1045,
+          "bottom": 2331.859375
+        },
+        "head": {
+          "x": 88,
+          "y": 317.765625,
+          "width": 1158.671875,
+          "height": 376.09375,
+          "right": 1246.671875,
+          "bottom": 693.859375
+        },
+        "note": {
+          "x": 88,
+          "y": 2619.28125,
+          "width": 1144,
+          "height": 45.84375,
+          "right": 1232,
+          "bottom": 2665.125
+        },
+        "foot": {
+          "x": 88,
+          "y": 2734.796875,
+          "width": 1144,
+          "height": 62.328125,
+          "right": 1232,
+          "bottom": 2797.125
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1320,
+          "height": 2868,
+          "right": 1320,
+          "bottom": 2868
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-grande/02-chamados-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "eaf7d5a50e05e4b357468e6342cb148186e7c11e4d707102770d9f867328f44a",
+      "sourceSha256": "2e68a981ce9d92a7c42f9c4a15fd74121b2791d9e01cba685cee6c7e5f42c109",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 294.109375,
+          "y": 813.546875,
+          "width": 731.78125,
+          "height": 1499.203125,
+          "right": 1025.890625,
+          "bottom": 2312.75
+        },
+        "phone": {
+          "x": 275,
+          "y": 794.4375,
+          "width": 770,
+          "height": 1537.421875,
+          "right": 1045,
+          "bottom": 2331.859375
+        },
+        "head": {
+          "x": 88,
+          "y": 317.765625,
+          "width": 1158.671875,
+          "height": 376.09375,
+          "right": 1246.671875,
+          "bottom": 693.859375
+        },
+        "note": {
+          "x": 88,
+          "y": 2619.28125,
+          "width": 1144,
+          "height": 45.84375,
+          "right": 1232,
+          "bottom": 2665.125
+        },
+        "foot": {
+          "x": 88,
+          "y": 2734.796875,
+          "width": 1144,
+          "height": 62.328125,
+          "right": 1232,
+          "bottom": 2797.125
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1320,
+          "height": 2868,
+          "right": 1320,
+          "bottom": 2868
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-grande/03-mesas-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "37a108c748845aadadea813baa4d28ef972015d33023da2071b8068106ea4b23",
+      "sourceSha256": "d5d94765afe44949ea7542395613ad94db1ee342b1a49e8018902982a9f3963c",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 294.109375,
+          "y": 813.546875,
+          "width": 731.78125,
+          "height": 1583.640625,
+          "right": 1025.890625,
+          "bottom": 2397.1875
+        },
+        "phone": {
+          "x": 275,
+          "y": 794.4375,
+          "width": 770,
+          "height": 1621.859375,
+          "right": 1045,
+          "bottom": 2416.296875
+        },
+        "head": {
+          "x": 88,
+          "y": 317.765625,
+          "width": 1158.671875,
+          "height": 376.09375,
+          "right": 1246.671875,
+          "bottom": 693.859375
+        },
+        "note": {
+          "x": 88,
+          "y": 2619.28125,
+          "width": 1144,
+          "height": 45.84375,
+          "right": 1232,
+          "bottom": 2665.125
+        },
+        "foot": {
+          "x": 88,
+          "y": 2734.796875,
+          "width": 1144,
+          "height": 62.328125,
+          "right": 1232,
+          "bottom": 2797.125
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1320,
+          "height": 2868,
+          "right": 1320,
+          "bottom": 2868
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2532,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-grande/04-opcionais-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "7ceb8473b84a25eff374218e7ccc95d89052b56b022a9067e2fbe42172a7fc4d",
+      "sourceSha256": "54c4afd06f5e36195a691b0f1ce62cac5760a8aa069b6af7c17e77b9073aded7",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 294.109375,
+          "y": 813.546875,
+          "width": 731.78125,
+          "height": 1583.640625,
+          "right": 1025.890625,
+          "bottom": 2397.1875
+        },
+        "phone": {
+          "x": 275,
+          "y": 794.4375,
+          "width": 770,
+          "height": 1621.859375,
+          "right": 1045,
+          "bottom": 2416.296875
+        },
+        "head": {
+          "x": 88,
+          "y": 317.765625,
+          "width": 1158.671875,
+          "height": 376.09375,
+          "right": 1246.671875,
+          "bottom": 693.859375
+        },
+        "note": {
+          "x": 88,
+          "y": 2619.28125,
+          "width": 1144,
+          "height": 45.84375,
+          "right": 1232,
+          "bottom": 2665.125
+        },
+        "foot": {
+          "x": 88,
+          "y": 2734.796875,
+          "width": 1144,
+          "height": 62.328125,
+          "right": 1232,
+          "bottom": 2797.125
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1320,
+          "height": 2868,
+          "right": 1320,
+          "bottom": 2868
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2532,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-grande/05-nfc-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "4a925d775002dffbd9bd7d656fd296cc1a364454f0476f8b70788bf6aefda655",
+      "sourceSha256": "23cab91821b3d730a116ea692bfb0c22946faa05c656fed1c7c43676fe2b98ed",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 294.109375,
+          "y": 813.546875,
+          "width": 731.78125,
+          "height": 1583.640625,
+          "right": 1025.890625,
+          "bottom": 2397.1875
+        },
+        "phone": {
+          "x": 275,
+          "y": 794.4375,
+          "width": 770,
+          "height": 1621.859375,
+          "right": 1045,
+          "bottom": 2416.296875
+        },
+        "head": {
+          "x": 88,
+          "y": 317.765625,
+          "width": 1158.671875,
+          "height": 376.09375,
+          "right": 1246.671875,
+          "bottom": 693.859375
+        },
+        "note": {
+          "x": 88,
+          "y": 2619.28125,
+          "width": 1144,
+          "height": 45.84375,
+          "right": 1232,
+          "bottom": 2665.125
+        },
+        "foot": {
+          "x": 88,
+          "y": 2734.796875,
+          "width": 1144,
+          "height": 62.328125,
+          "right": 1232,
+          "bottom": 2797.125
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1320,
+          "height": 2868,
+          "right": 1320,
+          "bottom": 2868
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2532,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-grande/06-mesa-ativada-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "76eb9aba897dc5e7ef9e156fe97acfa9c2cea0747bae7301e4a6eb9d0306d797",
+      "sourceSha256": "71296bbae9817cb66578fbfe296adef9904c68c3094ecb997fc4cc34c3ea5bfb",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 294.109375,
+          "y": 813.546875,
+          "width": 731.78125,
+          "height": 1499.203125,
+          "right": 1025.890625,
+          "bottom": 2312.75
+        },
+        "phone": {
+          "x": 275,
+          "y": 794.4375,
+          "width": 770,
+          "height": 1537.421875,
+          "right": 1045,
+          "bottom": 2331.859375
+        },
+        "head": {
+          "x": 88,
+          "y": 317.765625,
+          "width": 1158.671875,
+          "height": 376.09375,
+          "right": 1246.671875,
+          "bottom": 693.859375
+        },
+        "note": {
+          "x": 88,
+          "y": 2619.28125,
+          "width": 1144,
+          "height": 45.84375,
+          "right": 1232,
+          "bottom": 2665.125
+        },
+        "foot": {
+          "x": 88,
+          "y": 2734.796875,
+          "width": 1144,
+          "height": 62.328125,
+          "right": 1232,
+          "bottom": 2797.125
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1320,
+          "height": 2868,
+          "right": 1320,
+          "bottom": 2868
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-grande/07-cliente-navegador-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "762a2697215c825687d004589a885765743f654936e45d02f3cd4241cfb35c17",
+      "sourceSha256": "952876d9c7428d2d24443f0ee088f13821a59b353294e833bed7960d00760026",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 294.109375,
+          "y": 813.546875,
+          "width": 731.78125,
+          "height": 1499.203125,
+          "right": 1025.890625,
+          "bottom": 2312.75
+        },
+        "phone": {
+          "x": 275,
+          "y": 794.4375,
+          "width": 770,
+          "height": 1537.421875,
+          "right": 1045,
+          "bottom": 2331.859375
+        },
+        "head": {
+          "x": 88,
+          "y": 317.765625,
+          "width": 1158.671875,
+          "height": 434.8125,
+          "right": 1246.671875,
+          "bottom": 752.578125
+        },
+        "note": {
+          "x": 88,
+          "y": 2619.28125,
+          "width": 1144,
+          "height": 45.84375,
+          "right": 1232,
+          "bottom": 2665.125
+        },
+        "foot": {
+          "x": 88,
+          "y": 2734.796875,
+          "width": 1144,
+          "height": 62.328125,
+          "right": 1232,
+          "bottom": 2797.125
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1320,
+          "height": 2868,
+          "right": 1320,
+          "bottom": 2868
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-medio/01-pedidos-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "5f6d941841809498eb2aed6267e0346cb7d1326f6263c807ddf55cacd5c3ea04",
+      "sourceSha256": "2e68a981ce9d92a7c42f9c4a15fd74121b2791d9e01cba685cee6c7e5f42c109",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 268.875,
+          "y": 743.453125,
+          "width": 668.25,
+          "height": 1369.046875,
+          "right": 937.125,
+          "bottom": 2112.5
+        },
+        "phone": {
+          "x": 251.25,
+          "y": 725.828125,
+          "width": 703.5,
+          "height": 1404.296875,
+          "right": 954.75,
+          "bottom": 2130.125
+        },
+        "head": {
+          "x": 80.390625,
+          "y": 290.328125,
+          "width": 1058.609375,
+          "height": 343.609375,
+          "right": 1139,
+          "bottom": 633.9375
+        },
+        "note": {
+          "x": 80.390625,
+          "y": 2394.765625,
+          "width": 1045.21875,
+          "height": 41.875,
+          "right": 1125.609375,
+          "bottom": 2436.640625
+        },
+        "foot": {
+          "x": 80.390625,
+          "y": 2499.4375,
+          "width": 1045.21875,
+          "height": 57.796875,
+          "right": 1125.609375,
+          "bottom": 2557.234375
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1206,
+          "height": 2622,
+          "right": 1206,
+          "bottom": 2622
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-medio/02-chamados-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "9d1b46475b534680b6a0354a2e505c7b1c7f8cfe5f8b42bb104b14cbe255f38f",
+      "sourceSha256": "2e68a981ce9d92a7c42f9c4a15fd74121b2791d9e01cba685cee6c7e5f42c109",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 268.875,
+          "y": 743.453125,
+          "width": 668.25,
+          "height": 1369.046875,
+          "right": 937.125,
+          "bottom": 2112.5
+        },
+        "phone": {
+          "x": 251.25,
+          "y": 725.828125,
+          "width": 703.5,
+          "height": 1404.296875,
+          "right": 954.75,
+          "bottom": 2130.125
+        },
+        "head": {
+          "x": 80.390625,
+          "y": 290.328125,
+          "width": 1058.609375,
+          "height": 343.609375,
+          "right": 1139,
+          "bottom": 633.9375
+        },
+        "note": {
+          "x": 80.390625,
+          "y": 2394.765625,
+          "width": 1045.21875,
+          "height": 41.875,
+          "right": 1125.609375,
+          "bottom": 2436.640625
+        },
+        "foot": {
+          "x": 80.390625,
+          "y": 2499.4375,
+          "width": 1045.21875,
+          "height": 57.796875,
+          "right": 1125.609375,
+          "bottom": 2557.234375
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1206,
+          "height": 2622,
+          "right": 1206,
+          "bottom": 2622
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-medio/03-mesas-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "bc6d90b8c722fb02848bb30c5b7be0dac873424594f923c74b019459f5e0ba70",
+      "sourceSha256": "d5d94765afe44949ea7542395613ad94db1ee342b1a49e8018902982a9f3963c",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 268.875,
+          "y": 743.453125,
+          "width": 668.25,
+          "height": 1446.15625,
+          "right": 937.125,
+          "bottom": 2189.609375
+        },
+        "phone": {
+          "x": 251.25,
+          "y": 725.828125,
+          "width": 703.5,
+          "height": 1481.40625,
+          "right": 954.75,
+          "bottom": 2207.234375
+        },
+        "head": {
+          "x": 80.390625,
+          "y": 290.328125,
+          "width": 1058.609375,
+          "height": 343.609375,
+          "right": 1139,
+          "bottom": 633.9375
+        },
+        "note": {
+          "x": 80.390625,
+          "y": 2394.765625,
+          "width": 1045.21875,
+          "height": 41.875,
+          "right": 1125.609375,
+          "bottom": 2436.640625
+        },
+        "foot": {
+          "x": 80.390625,
+          "y": 2499.4375,
+          "width": 1045.21875,
+          "height": 57.796875,
+          "right": 1125.609375,
+          "bottom": 2557.234375
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1206,
+          "height": 2622,
+          "right": 1206,
+          "bottom": 2622
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2532,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-medio/04-opcionais-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "629492be915d9e69f68a6c1a8ca737014ee8ee4e368098bf7663d0dcb0e58b3f",
+      "sourceSha256": "54c4afd06f5e36195a691b0f1ce62cac5760a8aa069b6af7c17e77b9073aded7",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 268.875,
+          "y": 743.453125,
+          "width": 668.25,
+          "height": 1446.15625,
+          "right": 937.125,
+          "bottom": 2189.609375
+        },
+        "phone": {
+          "x": 251.25,
+          "y": 725.828125,
+          "width": 703.5,
+          "height": 1481.40625,
+          "right": 954.75,
+          "bottom": 2207.234375
+        },
+        "head": {
+          "x": 80.390625,
+          "y": 290.328125,
+          "width": 1058.609375,
+          "height": 343.609375,
+          "right": 1139,
+          "bottom": 633.9375
+        },
+        "note": {
+          "x": 80.390625,
+          "y": 2394.765625,
+          "width": 1045.21875,
+          "height": 41.875,
+          "right": 1125.609375,
+          "bottom": 2436.640625
+        },
+        "foot": {
+          "x": 80.390625,
+          "y": 2499.4375,
+          "width": 1045.21875,
+          "height": 57.796875,
+          "right": 1125.609375,
+          "bottom": 2557.234375
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1206,
+          "height": 2622,
+          "right": 1206,
+          "bottom": 2622
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2532,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-medio/05-nfc-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "2f9cb0b6ad9ec595446c39713eb3ef5d41cdeb31eb436347598888eb496168d5",
+      "sourceSha256": "23cab91821b3d730a116ea692bfb0c22946faa05c656fed1c7c43676fe2b98ed",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 268.875,
+          "y": 743.453125,
+          "width": 668.25,
+          "height": 1446.15625,
+          "right": 937.125,
+          "bottom": 2189.609375
+        },
+        "phone": {
+          "x": 251.25,
+          "y": 725.828125,
+          "width": 703.5,
+          "height": 1481.40625,
+          "right": 954.75,
+          "bottom": 2207.234375
+        },
+        "head": {
+          "x": 80.390625,
+          "y": 290.328125,
+          "width": 1058.609375,
+          "height": 343.609375,
+          "right": 1139,
+          "bottom": 633.9375
+        },
+        "note": {
+          "x": 80.390625,
+          "y": 2394.765625,
+          "width": 1045.21875,
+          "height": 41.875,
+          "right": 1125.609375,
+          "bottom": 2436.640625
+        },
+        "foot": {
+          "x": 80.390625,
+          "y": 2499.4375,
+          "width": 1045.21875,
+          "height": 57.796875,
+          "right": 1125.609375,
+          "bottom": 2557.234375
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1206,
+          "height": 2622,
+          "right": 1206,
+          "bottom": 2622
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2532,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-medio/06-mesa-ativada-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "703655b454069c04b44cb06e6ece6e6deefc165061176220bab9f2db7241ded4",
+      "sourceSha256": "71296bbae9817cb66578fbfe296adef9904c68c3094ecb997fc4cc34c3ea5bfb",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 268.875,
+          "y": 743.453125,
+          "width": 668.25,
+          "height": 1369.046875,
+          "right": 937.125,
+          "bottom": 2112.5
+        },
+        "phone": {
+          "x": 251.25,
+          "y": 725.828125,
+          "width": 703.5,
+          "height": 1404.296875,
+          "right": 954.75,
+          "bottom": 2130.125
+        },
+        "head": {
+          "x": 80.390625,
+          "y": 290.328125,
+          "width": 1058.609375,
+          "height": 343.609375,
+          "right": 1139,
+          "bottom": 633.9375
+        },
+        "note": {
+          "x": 80.390625,
+          "y": 2394.765625,
+          "width": 1045.21875,
+          "height": 41.875,
+          "right": 1125.609375,
+          "bottom": 2436.640625
+        },
+        "foot": {
+          "x": 80.390625,
+          "y": 2499.4375,
+          "width": 1045.21875,
+          "height": 57.796875,
+          "right": 1125.609375,
+          "bottom": 2557.234375
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1206,
+          "height": 2622,
+          "right": 1206,
+          "bottom": 2622
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    },
+    {
+      "file": "app-store-iphone-medio/07-cliente-navegador-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": 2,
+      "mode": "RGB",
+      "alpha": false,
+      "sha256": "fef1961863f010f2c30b6f23a990d23121ca072362afbb0988547e0b49e419fe",
+      "sourceSha256": "952876d9c7428d2d24443f0ee088f13821a59b353294e833bed7960d00760026",
+      "sourceUnchanged": true,
+      "geometry": {
+        "screen": {
+          "x": 268.875,
+          "y": 743.453125,
+          "width": 668.25,
+          "height": 1369.046875,
+          "right": 937.125,
+          "bottom": 2112.5
+        },
+        "phone": {
+          "x": 251.25,
+          "y": 725.828125,
+          "width": 703.5,
+          "height": 1404.296875,
+          "right": 954.75,
+          "bottom": 2130.125
+        },
+        "head": {
+          "x": 80.390625,
+          "y": 290.328125,
+          "width": 1058.609375,
+          "height": 397.25,
+          "right": 1139,
+          "bottom": 687.578125
+        },
+        "note": {
+          "x": 80.390625,
+          "y": 2394.765625,
+          "width": 1045.21875,
+          "height": 41.875,
+          "right": 1125.609375,
+          "bottom": 2436.640625
+        },
+        "foot": {
+          "x": 80.390625,
+          "y": 2499.4375,
+          "width": 1045.21875,
+          "height": 57.796875,
+          "right": 1125.609375,
+          "bottom": 2557.234375
+        },
+        "art": {
+          "x": 0,
+          "y": 0,
+          "width": 1206,
+          "height": 2622,
+          "right": 1206,
+          "bottom": 2622
+        },
+        "naturalWidth": 1170,
+        "naturalHeight": 2397,
+        "proportional": true,
+        "wholeScreen": true,
+        "noOverlap": true,
+        "fontsLoaded": true
+      }
+    }
+  ],
+  "banner": {
+    "file": "google-play/play-store-feature-1024x500.png",
+    "width": 1024,
+    "height": 500,
+    "bitDepth": 8,
+    "colorType": 2,
+    "mode": "RGB",
+    "alpha": false,
+    "sha256": "2076a4e303e1fd4f8450500bc990a5ab275bfd305c72ba8308d08f2fbe0839b4",
+    "capture": "painel-03-ao-vivo.png",
+    "layout": {
+      "wholeScreen": true,
+      "proportional": true,
+      "phoneWithinCanvas": true
+    },
+    "requirementsSource": "https://support.google.com/googleplay/android-developer/answer/9866151"
+  },
+  "previews": [
+    {
+      "file": "previa-google-play.jpg",
+      "width": 1880,
+      "height": 680,
+      "format": "JPEG",
+      "sha256": "1bd65203f20b7df7b31b356f9cfb2ff020ab64fa6c5c0451984ed357ab9bd5a2"
+    },
+    {
+      "file": "previa-app-store.jpg",
+      "width": 1880,
+      "height": 680,
+      "format": "JPEG",
+      "sha256": "47091f83a96f0c667cd80cd83e671c443315d795d061eb4628444f29616173b3"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "quantidade": 22,
+  "dimensoes_corretas": true,
+  "sem_canal_alpha": true,
+  "status_editorial": "Pendente de telas reais por plataforma",
+  "arquivos": [
+    {
+      "arquivo": "google-play/01-pedidos-1080x1920.png",
+      "dimensoes": [
+        1080,
+        1920
+      ],
+      "modo": "RGB",
+      "bytes": 780418,
+      "sha256": "89e3a1b92c8d4ee2a90cfd1e942be0dd90181db1bee331da67fb4680a85886d5"
+    },
+    {
+      "arquivo": "google-play/02-chamados-1080x1920.png",
+      "dimensoes": [
+        1080,
+        1920
+      ],
+      "modo": "RGB",
+      "bytes": 790534,
+      "sha256": "84d7af0e244109577dea3e3d9dad5f797a2de3d96a97c81522fa4402d24629c2"
+    },
+    {
+      "arquivo": "google-play/03-mesas-1080x1920.png",
+      "dimensoes": [
+        1080,
+        1920
+      ],
+      "modo": "RGB",
+      "bytes": 764051,
+      "sha256": "5c4ab87dd97b7589153af888628fdca9d5b499f88dd0d01f2ff7fc082e1be67d"
+    },
+    {
+      "arquivo": "google-play/04-cardapio-1080x1920.png",
+      "dimensoes": [
+        1080,
+        1920
+      ],
+      "modo": "RGB",
+      "bytes": 881566,
+      "sha256": "b57739e20e9cfe4f01bbe6be51bc803dc1faba2ba2143eef0786e3952dec56df"
+    },
+    {
+      "arquivo": "google-play/05-nfc-1080x1920.png",
+      "dimensoes": [
+        1080,
+        1920
+      ],
+      "modo": "RGB",
+      "bytes": 495311,
+      "sha256": "2c3cba74efc5cdc4a90d30df185a28eb0438a4ea58d316b20178ffa9794c0637"
+    },
+    {
+      "arquivo": "google-play/06-mesa-ativada-1080x1920.png",
+      "dimensoes": [
+        1080,
+        1920
+      ],
+      "modo": "RGB",
+      "bytes": 471486,
+      "sha256": "df54b9c2b1df62f4481662cbf703c977328d6bdd86967201cb6af341c4bdd3d6"
+    },
+    {
+      "arquivo": "google-play/07-feed-cliente-1080x1920.png",
+      "dimensoes": [
+        1080,
+        1920
+      ],
+      "modo": "RGB",
+      "bytes": 874248,
+      "sha256": "620180515919460c379a8bba23c61dc66a471426b717fd1e7a24ef4f4eab722f"
+    },
+    {
+      "arquivo": "app-store-iphone-medio/01-pedidos-1206x2622.png",
+      "dimensoes": [
+        1206,
+        2622
+      ],
+      "modo": "RGB",
+      "bytes": 924675,
+      "sha256": "e2eb52ca922e88b715485a95f8d463fd80c842c9a7d84c3ac32cfe46bd2316c6"
+    },
+    {
+      "arquivo": "app-store-iphone-medio/02-chamados-1206x2622.png",
+      "dimensoes": [
+        1206,
+        2622
+      ],
+      "modo": "RGB",
+      "bytes": 937887,
+      "sha256": "0271501528413931e90b45839141d0ac84ad27891deffb637b40c7b054f58ff7"
+    },
+    {
+      "arquivo": "app-store-iphone-medio/03-mesas-1206x2622.png",
+      "dimensoes": [
+        1206,
+        2622
+      ],
+      "modo": "RGB",
+      "bytes": 905634,
+      "sha256": "9ffc529744c326e48ef99a9eb9d91aa5a2c57eea59c2c9befb22abef3ba63c46"
+    },
+    {
+      "arquivo": "app-store-iphone-medio/04-cardapio-1206x2622.png",
+      "dimensoes": [
+        1206,
+        2622
+      ],
+      "modo": "RGB",
+      "bytes": 1231388,
+      "sha256": "c1eb25ec9d39db8e03ce8c0e19b77efb1efaa2f91077919c93a1f8cb79c4b2ea"
+    },
+    {
+      "arquivo": "app-store-iphone-medio/05-nfc-1206x2622.png",
+      "dimensoes": [
+        1206,
+        2622
+      ],
+      "modo": "RGB",
+      "bytes": 735145,
+      "sha256": "ca87ce313580d2e5239d3efbabe50f1098a62eddbf58071464dec49c91c12e19"
+    },
+    {
+      "arquivo": "app-store-iphone-medio/06-mesa-ativada-1206x2622.png",
+      "dimensoes": [
+        1206,
+        2622
+      ],
+      "modo": "RGB",
+      "bytes": 695973,
+      "sha256": "7ac52d72c074883f86eed923d6ace739ee5d4d9cf46aa002b862c45cf01300ed"
+    },
+    {
+      "arquivo": "app-store-iphone-medio/07-feed-cliente-1206x2622.png",
+      "dimensoes": [
+        1206,
+        2622
+      ],
+      "modo": "RGB",
+      "bytes": 1423448,
+      "sha256": "6b4e468d224ca31c61679952e1173c3d4ffa48d65c2d86c582bfbaa360ee9c10"
+    },
+    {
+      "arquivo": "app-store-iphone-grande/01-pedidos-1320x2868.png",
+      "dimensoes": [
+        1320,
+        2868
+      ],
+      "modo": "RGB",
+      "bytes": 1064203,
+      "sha256": "95675b5c89fc8e194b97964ff72a84c859f66d3bc93243c2dec33b3e33d9b151"
+    },
+    {
+      "arquivo": "app-store-iphone-grande/02-chamados-1320x2868.png",
+      "dimensoes": [
+        1320,
+        2868
+      ],
+      "modo": "RGB",
+      "bytes": 1076087,
+      "sha256": "b04f3def5dde017bc49d217a45205d0801aba00ed9183908137563025e7c5f75"
+    },
+    {
+      "arquivo": "app-store-iphone-grande/03-mesas-1320x2868.png",
+      "dimensoes": [
+        1320,
+        2868
+      ],
+      "modo": "RGB",
+      "bytes": 1042052,
+      "sha256": "ada4b12ad6c9460f2521d1701cc7e2cd793c11c07370d7b64579599167745770"
+    },
+    {
+      "arquivo": "app-store-iphone-grande/04-cardapio-1320x2868.png",
+      "dimensoes": [
+        1320,
+        2868
+      ],
+      "modo": "RGB",
+      "bytes": 1421292,
+      "sha256": "19d133f3547a1728fb473e2e38f5ad266e5693b857a3bac4d18a3a5fe2cc4b12"
+    },
+    {
+      "arquivo": "app-store-iphone-grande/05-nfc-1320x2868.png",
+      "dimensoes": [
+        1320,
+        2868
+      ],
+      "modo": "RGB",
+      "bytes": 834539,
+      "sha256": "af2cc86b0aea88f68313b78e4d6861e579a047307044ec870b10413fc3bc08a1"
+    },
+    {
+      "arquivo": "app-store-iphone-grande/06-mesa-ativada-1320x2868.png",
+      "dimensoes": [
+        1320,
+        2868
+      ],
+      "modo": "RGB",
+      "bytes": 791816,
+      "sha256": "9a8d28d41fc2141ac25b02f72fd78b8a8c1a26c6a4dc7c9717847da33e61dc69"
+    },
+    {
+      "arquivo": "app-store-iphone-grande/07-feed-cliente-1320x2868.png",
+      "dimensoes": [
+        1320,
+        2868
+      ],
+      "modo": "RGB",
+      "bytes": 1642434,
+      "sha256": "1af35659c0d5aca6e95bf1d1e33cf29918809abf87e4e6ea63e614b461cc5932"
+    },
+    {
+      "arquivo": "google-play/feature-1024x500.png",
+      "dimensoes": [
+        1024,
+        500
+      ],
+      "modo": "RGB",
+      "bytes": 298690,
+      "sha256": "746ee9a7d7e4f9771ac0f7bcd5cf6e99250561ab6de7d1c1046951cd9206b365"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Garfeed · Banner da loja</title>
+<style>
+@font-face{font-family:Nunito;src:url(fontes/nunito-900.woff2);font-weight:900}
+@font-face{font-family:Inter;src:url(fontes/inter-400.woff2);font-weight:400}
+@font-face{font-family:Inter;src:url(fontes/inter-600.woff2);font-weight:600}
+*{box-sizing:border-box}body{margin:0;background:#FFF8F2;color:#142433;font-family:Inter,sans-serif}
+.banner{width:1024px;height:500px;position:relative;overflow:hidden;isolation:isolate}
+.orb{position:absolute;width:640px;height:640px;left:618px;top:-70px;border-radius:50%;background:#FFE9DC;z-index:-1}
+.accent{position:absolute;width:400px;height:400px;left:660px;top:270px;border-radius:50%;background:#FE581D;z-index:-1}
+.logo{position:absolute;left:64px;top:46px;width:270px;height:auto}
+.eyebrow{position:absolute;left:64px;top:149px;margin:0;font:600 14px Inter;letter-spacing:2px;text-transform:uppercase;color:#E54A12}
+h1{position:absolute;left:64px;top:187px;margin:0;font:900 57px/1.05 Nunito;letter-spacing:-1.6px}
+em{color:#FE581D;font-style:normal}.sub{position:absolute;left:64px;top:333px;margin:0;font-size:22px;line-height:1.5}
+.phone{position:absolute;left:737px;top:40px;width:202px;padding:7px;background:#142433;border:1px solid #3A4756;border-radius:20px;box-shadow:0 12px 24px #14243325}
+.screen{display:block;width:100%;height:auto}
+</style>
+<main class="banner">
+ <div class="orb"></div><div class="accent"></div>
+ <img class="logo" src="assets/logo-aprovada-original.png" alt="Garfeed">
+ <p class="eyebrow">Painel do restaurante</p>
+ <h1>Seu restaurante.<br><em>Em tempo real.</em></h1>
+ <p class="sub">Pedidos, chamados e mesas.<br>Acompanhe pelo painel Garfeed.</p>
+ <div class="phone"><img class="screen" src="assets/painel-03-ao-vivo.png" alt="Captura real do painel ao vivo"></div>
+</main>
+<script>window.artReady=(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(im=>im.decode()));})();</script>
+</html>

@@ -1,0 +1,276 @@
+{
+  "version": 2,
+  "status": "GERADO_COM_CAPTURAS_REAIS_SEM_VALORES_MONETARIOS",
+  "locale": "pt-BR",
+  "direction": "Direção de arte da v1: logo original, Nunito/Inter locais, creme, laranja e azul-escuro.",
+  "constraints": {
+    "wholeScreens": true,
+    "neutralPhoneFrames": true,
+    "noMonetaryValues": true,
+    "noSubscriptionScreens": true,
+    "noRegistration": true
+  },
+  "slides": [
+    {
+      "slug": "01-pedidos",
+      "eye": "Painel do restaurante",
+      "title": "Pedidos em  tempo real.",
+      "sub": "Acompanhe os pedidos das mesas no painel ao vivo.",
+      "screen": "painel-03-ao-vivo.png",
+      "note": "Novos pedidos · Em preparo · Prontos",
+      "slide": 1,
+      "source": "../lojas/capturas-android/painel-03-ao-vivo.png"
+    },
+    {
+      "slug": "02-chamados",
+      "eye": "Atendimento conectado",
+      "title": "Chamados e conta.  À vista.",
+      "sub": "Veja quem chamou o garçom ou pediu a conta.",
+      "screen": "painel-03-ao-vivo.png",
+      "note": "Chamados das mesas no painel do restaurante.",
+      "slide": 2,
+      "source": "../lojas/capturas-android/painel-03-ao-vivo.png"
+    },
+    {
+      "slug": "03-mesas",
+      "eye": "Organização do salão",
+      "title": "Cada mesa.  Tudo à vista.",
+      "sub": "Gerencie as mesas e consulte seus status.",
+      "screen": "painel-05-mesas-gerenciar.png",
+      "note": "Mesas e placas vinculadas em um só lugar.",
+      "slide": 3,
+      "source": "../lojas/capturas-android/painel-05-mesas-gerenciar.png"
+    },
+    {
+      "slug": "04-opcionais",
+      "eye": "Gestão do cardápio",
+      "title": "Organize os  opcionais.",
+      "sub": "Crie grupos de opções para os itens do cardápio.",
+      "screen": "painel-08-opcionais.png",
+      "note": "Opções obrigatórias ou adicionais para o pedido.",
+      "slide": 4,
+      "source": "../lojas/capturas-android/painel-08-opcionais.png"
+    },
+    {
+      "slug": "05-nfc",
+      "eye": "Ativação de mesas",
+      "title": "Aproxime.  Vincule a placa.",
+      "sub": "Vincule a plaquinha à mesa pelo painel do restaurante.",
+      "screen": "painel-10-vincular-placa.png",
+      "note": "Identifique a placa por NFC, QR ou código.",
+      "activation": true,
+      "slide": 5,
+      "source": "../lojas/capturas-android/painel-10-vincular-placa.png"
+    },
+    {
+      "slug": "06-mesa-ativada",
+      "eye": "Tudo pronto para atender",
+      "title": "Mesa ativada.  Pode chegar.",
+      "sub": "O cliente acessa os serviços da mesa no navegador.",
+      "screen": "cardapio-07-mesa.png",
+      "note": "Experiência do cliente · Sem instalar o app.",
+      "activation": true,
+      "clientScreen": true,
+      "slide": 6,
+      "source": "../lojas/capturas-android/cardapio-07-mesa.png"
+    },
+    {
+      "slug": "07-cliente-navegador",
+      "eye": "O que o seu cliente vê",
+      "title": "Seu cliente.  No navegador.",
+      "sub": "O cliente chama o garçom direto pelo navegador,<br>sem instalar o app.",
+      "screen": "cardapio-08-chamar-garcom.png",
+      "note": "Atendimento conectado à mesa do cliente.",
+      "client": true,
+      "clientScreen": true,
+      "slide": 7,
+      "source": "../lojas/capturas-android/cardapio-08-chamar-garcom.png"
+    }
+  ],
+  "files": [
+    {
+      "file": "google-play/01-pedidos-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 1,
+      "capture": "painel-03-ao-vivo.png"
+    },
+    {
+      "file": "google-play/02-chamados-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 2,
+      "capture": "painel-03-ao-vivo.png"
+    },
+    {
+      "file": "google-play/03-mesas-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 3,
+      "capture": "painel-05-mesas-gerenciar.png"
+    },
+    {
+      "file": "google-play/04-opcionais-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 4,
+      "capture": "painel-08-opcionais.png"
+    },
+    {
+      "file": "google-play/05-nfc-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 5,
+      "capture": "painel-10-vincular-placa.png"
+    },
+    {
+      "file": "google-play/06-mesa-ativada-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 6,
+      "capture": "cardapio-07-mesa.png"
+    },
+    {
+      "file": "google-play/07-cliente-navegador-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 7,
+      "capture": "cardapio-08-chamar-garcom.png"
+    },
+    {
+      "file": "app-store-iphone-grande/01-pedidos-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 1,
+      "capture": "painel-03-ao-vivo.png"
+    },
+    {
+      "file": "app-store-iphone-grande/02-chamados-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 2,
+      "capture": "painel-03-ao-vivo.png"
+    },
+    {
+      "file": "app-store-iphone-grande/03-mesas-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 3,
+      "capture": "painel-05-mesas-gerenciar.png"
+    },
+    {
+      "file": "app-store-iphone-grande/04-opcionais-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 4,
+      "capture": "painel-08-opcionais.png"
+    },
+    {
+      "file": "app-store-iphone-grande/05-nfc-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 5,
+      "capture": "painel-10-vincular-placa.png"
+    },
+    {
+      "file": "app-store-iphone-grande/06-mesa-ativada-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 6,
+      "capture": "cardapio-07-mesa.png"
+    },
+    {
+      "file": "app-store-iphone-grande/07-cliente-navegador-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 7,
+      "capture": "cardapio-08-chamar-garcom.png"
+    },
+    {
+      "file": "app-store-iphone-medio/01-pedidos-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 1,
+      "capture": "painel-03-ao-vivo.png"
+    },
+    {
+      "file": "app-store-iphone-medio/02-chamados-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 2,
+      "capture": "painel-03-ao-vivo.png"
+    },
+    {
+      "file": "app-store-iphone-medio/03-mesas-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 3,
+      "capture": "painel-05-mesas-gerenciar.png"
+    },
+    {
+      "file": "app-store-iphone-medio/04-opcionais-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 4,
+      "capture": "painel-08-opcionais.png"
+    },
+    {
+      "file": "app-store-iphone-medio/05-nfc-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 5,
+      "capture": "painel-10-vincular-placa.png"
+    },
+    {
+      "file": "app-store-iphone-medio/06-mesa-ativada-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 6,
+      "capture": "cardapio-07-mesa.png"
+    },
+    {
+      "file": "app-store-iphone-medio/07-cliente-navegador-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 7,
+      "capture": "cardapio-08-chamar-garcom.png"
+    }
+  ],
+  "banner": {
+    "file": "google-play/play-store-feature-1024x500.png",
+    "width": 1024,
+    "height": 500,
+    "bitDepth": 8,
+    "colorType": 2,
+    "mode": "RGB",
+    "alpha": false,
+    "sha256": "2076a4e303e1fd4f8450500bc990a5ab275bfd305c72ba8308d08f2fbe0839b4",
+    "capture": "painel-03-ao-vivo.png",
+    "layout": {
+      "wholeScreen": true,
+      "proportional": true,
+      "phoneWithinCanvas": true
+    },
+    "requirementsSource": "https://support.google.com/googleplay/android-developer/answer/9866151"
+  },
+  "previews": [
+    {
+      "file": "previa-google-play.jpg",
+      "width": 1880,
+      "height": 680,
+      "format": "JPEG",
+      "sha256": "1bd65203f20b7df7b31b356f9cfb2ff020ab64fa6c5c0451984ed357ab9bd5a2"
+    },
+    {
+      "file": "previa-app-store.jpg",
+      "width": 1880,
+      "height": 680,
+      "format": "JPEG",
+      "sha256": "47091f83a96f0c667cd80cd83e671c443315d795d061eb4628444f29616173b3"
+    }
+  ],
+  "remaining": [
+    "Revisão editorial final antes do envio às lojas.",
+    "Para retomar mapa de mesas, foto/vídeo e feed: fornecer novas capturas reais sem valores monetários."
+  ]
+}

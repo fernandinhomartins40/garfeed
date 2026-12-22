@@ -1,0 +1,186 @@
+{
+  "status": "OK",
+  "fotos": [
+    {
+      "arquivo": "smash-duplo-bacon.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 236240,
+      "KB": 236.2,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "316b6c3e61a4fe91b2b680324b08144513dd28eea115eaf1387c3105432c0edf"
+    },
+    {
+      "arquivo": "classico-da-casa.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 213208,
+      "KB": 213.2,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "8f50a089c1a98c1ecbfd653dae26e695c57b7b9dbb31df18f070bca59b9589f7"
+    },
+    {
+      "arquivo": "cheddar-melt.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 238541,
+      "KB": 238.5,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "7a97d1a9eab0fd4a0c03c6ce9827abb9196fb1e0701deb0460adfc84c62e17af"
+    },
+    {
+      "arquivo": "brasa-picante.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 228439,
+      "KB": 228.4,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "146efb653fa2359ca1c34e6bf8e02be4daf423ed1971b7a39e7cd29287e8265d"
+    },
+    {
+      "arquivo": "chicken-crispy.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 226838,
+      "KB": 226.8,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "0525ae4ec152f8a97c715bf8d4b208176df22d1c531d02eea4445c4c9a4bbdca"
+    },
+    {
+      "arquivo": "veggie-da-horta.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 216523,
+      "KB": 216.5,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "524b61159ad974ca6401bb902e11288f5c7d09cbe83fb7013c1f1d561fc2d97f"
+    },
+    {
+      "arquivo": "combo-brasa.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 227580,
+      "KB": 227.6,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "2e5f82c411f6cd37643cc56bc1f4b9c759366998ff247d9577d92d77be783298"
+    },
+    {
+      "arquivo": "combo-familia.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 264025,
+      "KB": 264.0,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "9a94fc8d0f68475fc6949815a85b9fa52636995e9d9ee022ec51df1680baa2b5"
+    },
+    {
+      "arquivo": "batata-rustica.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 223484,
+      "KB": 223.5,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "f0ede8ca96b276a2bc97f328e6419c4df5d5e8649217d90835dfb5be0ce6a078"
+    },
+    {
+      "arquivo": "batata-cheddar-bacon.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 209457,
+      "KB": 209.5,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "72ab6440eba971abda620b4d5f80e31fa7ecf7875e3950a53f93c734e4841dc1"
+    },
+    {
+      "arquivo": "onion-rings.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 206303,
+      "KB": 206.3,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "f3adf8fddcac23cb57d658f6a5b6f0f4fd5a4e9530853f2ab1b28498d7060a09"
+    },
+    {
+      "arquivo": "tiras-frango.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 212994,
+      "KB": 213.0,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "daa342b158a73a645ef166ca45f48826d3860f877c53f59096723a7eb6881800"
+    },
+    {
+      "arquivo": "chopp-pilsen.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 219851,
+      "KB": 219.9,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "cabf92b06bec4539f353233d0121835ab472df2d5a0cd0d9e3f6d1866ca621b3"
+    },
+    {
+      "arquivo": "limonada-suica.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 184790,
+      "KB": 184.8,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "fcaa22c3ef63832ee2ec2cab7a609f53c32225d2dd4f8b38e34691b650e6e8bf"
+    },
+    {
+      "arquivo": "refrigerante-lata.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 202005,
+      "KB": 202.0,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "96f407d02dd9e46e3217c13a317952195cdc45cbb78d5bb84a7aa9b7ee6fd104"
+    },
+    {
+      "arquivo": "milkshake-ovomaltine.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 180330,
+      "KB": 180.3,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "14b9a2506c88ad922e6b0b97bcf02f860072bc2fc894e1b3cea2643a543ae452"
+    },
+    {
+      "arquivo": "brownie-sorvete.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 218925,
+      "KB": 218.9,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "67a25f591760b0186110be109549671cd2ff4adc9cc18d5ebcd4e8532b881718"
+    },
+    {
+      "arquivo": "petit-gateau.jpg",
+      "largura": 1080,
+      "altura": 1920,
+      "bytes": 197077,
+      "KB": 197.1,
+      "qualidadeJPEG": 85,
+      "perfil": "sRGB",
+      "sha256": "7613d10e9568b635bf7fb2696cd0f7ba71169509da34ca7a603a67492388ad10"
+    }
+  ],
+  "observacoes": "Arte gerada revisada visualmente; exportacao proporcional com recorte central minimo para 9:16. Sem videos."
+}

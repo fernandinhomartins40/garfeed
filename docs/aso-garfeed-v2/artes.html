@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Garfeed · Artes de loja v2</title>
+<style>
+@font-face{font-family:Nunito;src:url(fontes/nunito-900.woff2);font-weight:900}
+@font-face{font-family:Inter;src:url(fontes/inter-400.woff2);font-weight:400}
+@font-face{font-family:Inter;src:url(fontes/inter-600.woff2);font-weight:600}
+*{box-sizing:border-box}body{margin:0;background:#FFF8F2;color:#142433;font-family:Inter,sans-serif}
+.art{position:relative;width:1080px;overflow:hidden;background:#FFF8F2;isolation:isolate}
+.brand{position:absolute;left:72px;top:58px;width:294px;height:108px;background:#fff;border-radius:18px;display:flex;align-items:center;justify-content:center}
+.brand img{width:278px;height:auto}.audience{position:absolute;right:72px;top:95px;font-size:22px;font-weight:600;letter-spacing:1.3px;text-transform:uppercase}
+.head{position:absolute;left:72px;right:60px;top:230px}.eyebrow{font-size:24px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#E54A12;margin-bottom:24px}
+h1{font:900 83px/1.04 Nunito;margin:0;letter-spacing:-2.5px}h1 em{font-style:normal;color:#FE581D}
+.sub{font-size:31px;line-height:1.55;max-width:900px;margin:24px 0 0;color:#3A4756}
+.orb{position:absolute;width:1330px;height:1330px;border-radius:50%;background:#FFE9DC;left:-125px;top:650px;z-index:-1}
+.phone{position:absolute;padding:14px;background:#142433;border:2px solid #3A4756;border-radius:40px;box-shadow:0 18px 30px #14243322;left:50%;transform:translateX(-50%)}
+/* A captura inteira permanece retangular: sem máscara, recorte, retoque ou sobreposição. */
+.screen{width:100%;height:auto;display:block}
+.note{position:absolute;left:72px;right:72px;bottom:166px;text-align:center;font-size:25px;line-height:1.5;font-weight:600}
+.foot{position:absolute;bottom:58px;left:72px;right:72px;border-top:1px solid #14243324;padding-top:24px;display:flex;justify-content:space-between;font-size:22px;color:#3A4756}.foot b{color:#142433;font-weight:600}
+.activation .orb,.client .orb{width:1600px;height:1600px;top:850px;left:-260px;background:#FE581D}
+.activation .note,.client .note{color:#fff}.client{background:#142433;color:#fff}.client .sub{color:#fff}.client .eyebrow{color:#FE581D}.client .foot{border-color:#ffffff30;color:#fff}.client .foot b{color:#fff}
+.long .head{top:260px}.long h1{font-size:88px}.long .orb{top:900px;height:1600px;width:1600px;left:-260px}
+</style>
+<main id="root"></main>
+<script>
+const slides=[
+ {slug:'01-pedidos',eye:'Painel do restaurante',title:'Pedidos em<br><em>tempo real.</em>',sub:'Acompanhe os pedidos das mesas no painel ao vivo.',screen:'painel-03-ao-vivo.png',note:'Novos pedidos · Em preparo · Prontos'},
+ {slug:'02-chamados',eye:'Atendimento conectado',title:'Chamados e conta.<br><em>À vista.</em>',sub:'Veja quem chamou o garçom ou pediu a conta.',screen:'painel-03-ao-vivo.png',note:'Chamados das mesas no painel do restaurante.'},
+ {slug:'03-mesas',eye:'Organização do salão',title:'Cada mesa.<br><em>Tudo à vista.</em>',sub:'Gerencie as mesas e consulte seus status.',screen:'painel-05-mesas-gerenciar.png',note:'Mesas e placas vinculadas em um só lugar.'},
+ {slug:'04-opcionais',eye:'Gestão do cardápio',title:'Organize os<br><em>opcionais.</em>',sub:'Crie grupos de opções para os itens do cardápio.',screen:'painel-08-opcionais.png',note:'Opções obrigatórias ou adicionais para o pedido.'},
+ {slug:'05-nfc',eye:'Ativação de mesas',title:'Aproxime.<br><em>Vincule a placa.</em>',sub:'Vincule a plaquinha à mesa pelo painel do restaurante.',screen:'painel-10-vincular-placa.png',note:'Identifique a placa por NFC, QR ou código.',activation:true},
+ {slug:'06-mesa-ativada',eye:'Tudo pronto para atender',title:'Mesa ativada.<br><em>Pode chegar.</em>',sub:'O cliente acessa os serviços da mesa no navegador.',screen:'cardapio-07-mesa.png',note:'Experiência do cliente · Sem instalar o app.',activation:true,clientScreen:true},
+ {slug:'07-cliente-navegador',eye:'O que o seu cliente vê',title:'Seu cliente.<br><em>No navegador.</em>',sub:'O cliente chama o garçom direto pelo navegador,<br>sem instalar o app.',screen:'cardapio-08-chamar-garcom.png',note:'Atendimento conectado à mesa do cliente.',client:true,clientScreen:true}
+];
+const q=new URLSearchParams(location.search),i=Number(q.get('slide')||0),height=Number(q.get('height')||1920),d=slides[i];
+if(!d||!Number.isFinite(height)||height<1900)throw Error('Parâmetros inválidos');
+document.getElementById('root').innerHTML=`<article class="art ${d.activation?'activation':''} ${d.client?'client':''} ${height>2000?'long':''}" style="height:${height}px"><div class="brand"><img src="assets/logo-aprovada-original.png" alt="Garfeed"></div><span class="audience">${d.clientScreen?'Cliente no navegador':'App para restaurantes'}</span><header class="head"><div class="eyebrow">${d.eye}</div><h1>${d.title}</h1><p class="sub">${d.sub}</p></header><div class="orb"></div><div class="phone"><img class="screen" src="assets/${d.screen}" alt="Captura real: ${d.screen}"></div><div class="note">${d.note}</div><footer class="foot"><b>${d.clientScreen?'Cardápio no navegador':'Garfeed · Painel do restaurante'}</b><span>${String(i+1).padStart(2,'0')} / 07</span></footer></article>`;
+window.artReady=(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(im=>im.decode()));const im=document.querySelector('.screen'),phone=document.querySelector('.phone'),top=height>2000?650:600;const width=Math.min(height>2000?630:516,(height-280-top-32)*im.naturalWidth/im.naturalHeight+32);phone.style.width=`${width}px`;phone.style.top=`${top}px`;})();
+window.artInfo={...d,slide:i+1};
+</script>
+</html>

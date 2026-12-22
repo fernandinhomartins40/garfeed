@@ -1,0 +1,137 @@
+{
+  "status": "REVISAO_PENDENTE_TELAS_REAIS",
+  "locale": "pt-BR",
+  "files": [
+    {
+      "file": "google-play/01-pedidos-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 1
+    },
+    {
+      "file": "google-play/02-chamados-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 2
+    },
+    {
+      "file": "google-play/03-mesas-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 3
+    },
+    {
+      "file": "google-play/04-cardapio-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 4
+    },
+    {
+      "file": "google-play/05-nfc-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 5
+    },
+    {
+      "file": "google-play/06-mesa-ativada-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 6
+    },
+    {
+      "file": "google-play/07-feed-cliente-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "slide": 7
+    },
+    {
+      "file": "app-store-iphone-medio/01-pedidos-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 1
+    },
+    {
+      "file": "app-store-iphone-medio/02-chamados-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 2
+    },
+    {
+      "file": "app-store-iphone-medio/03-mesas-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 3
+    },
+    {
+      "file": "app-store-iphone-medio/04-cardapio-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 4
+    },
+    {
+      "file": "app-store-iphone-medio/05-nfc-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 5
+    },
+    {
+      "file": "app-store-iphone-medio/06-mesa-ativada-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 6
+    },
+    {
+      "file": "app-store-iphone-medio/07-feed-cliente-1206x2622.png",
+      "width": 1206,
+      "height": 2622,
+      "slide": 7
+    },
+    {
+      "file": "app-store-iphone-grande/01-pedidos-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 1
+    },
+    {
+      "file": "app-store-iphone-grande/02-chamados-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 2
+    },
+    {
+      "file": "app-store-iphone-grande/03-mesas-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 3
+    },
+    {
+      "file": "app-store-iphone-grande/04-cardapio-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 4
+    },
+    {
+      "file": "app-store-iphone-grande/05-nfc-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 5
+    },
+    {
+      "file": "app-store-iphone-grande/06-mesa-ativada-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 6
+    },
+    {
+      "file": "app-store-iphone-grande/07-feed-cliente-1320x2868.png",
+      "width": 1320,
+      "height": 2868,
+      "slide": 7
+    },
+    {
+      "file": "google-play/feature-1024x500.png",
+      "width": 1024,
+      "height": 500
+    }
+  ]
+}

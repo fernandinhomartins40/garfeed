@@ -1,0 +1,22 @@
+{
+  "source": "banner-app-store-master-gerado-v1.png",
+  "sourceSize": [
+    1914,
+    822
+  ],
+  "file": "banner-app-store-header-3840x1646-v1.png",
+  "size": [
+    3840,
+    1646
+  ],
+  "mode": "RGB",
+  "alpha": false,
+  "normalization": "Redimensionamento Lanczos para especificação Apple; sem montagem ou alteração de conteúdo.",
+  "artSafeArea": {
+    "x": 1097,
+    "y": 493,
+    "width": 1646,
+    "height": 661
+  },
+  "sha256": "4d3de4953c65f791c419e14261c4f26757195297b8813e1b625dee58aa7e9504"
+}
