@@ -1,0 +1,48 @@
+name: Teste fuse-admin (temporário, não publica)
+"on":
+  push:
+    branches: [feat/fuse-admin]
+permissions:
+  contents: read
+jobs:
+  # Sem banco: tipos, lint e unitários do pacote compartilhado. Falhou -> não implanta.
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm --filter @garfeed/shared test
+
+  # Testes da API (isolamento entre restaurantes, auth, pedidos, cobrança...) contra Postgres, Redis e MinIO
+  # descartáveis, os mesmos do docker-compose.dev.yml e com o .env.example, como o README manda rodar.
+  # Falhou -> não implanta.
+  api-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Postgres, Redis e MinIO de teste
+        run: |
+          cp .env.example .env
+          docker compose -f infra/docker-compose.dev.yml up -d --wait postgres redis minio
+          docker compose -f infra/docker-compose.dev.yml run --rm minio-init
+      - run: pnpm --filter api prisma migrate deploy
+      - run: pnpm --filter api seed
+      - run: pnpm --filter api test
+      - name: Desligar os serviços de teste
+        if: always()
+        run: docker compose -f infra/docker-compose.dev.yml down --volumes
+
