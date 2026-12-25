@@ -48,6 +48,8 @@ const Env = z.object({
   ASAAS_WEBHOOK_TOKEN: z.string().optional().transform((s) => s || undefined).pipe(z.string().min(32).max(255).optional()),
   /** Dias de tolerância depois do vencimento antes de suspender o restaurante. */
   BILLING_GRACE_DAYS: z.coerce.number().int().min(0).default(7),
+  /** Chave do conector do painel Fuse Control (modules/fuseAdmin). Vazia = desligado. */
+  FUSE_ADMIN_KEY: z.string().optional().transform((s) => s || undefined).pipe(z.string().min(32).optional()),
 });
 
 export const env = Env.parse(process.env);
