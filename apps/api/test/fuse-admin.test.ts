@@ -12,10 +12,10 @@ const BASE = '/fuse-admin/v1';
 let a: Fixture;
 let owner = '';
 let seq = 0;
-const call = (method: 'GET' | 'POST', path: string, body?: object, o: { key?: string; ts?: string } = {}) => {
+const call = (method: 'GET' | 'POST' | 'PATCH', path: string, body?: object, o: { key?: string; ts?: string } = {}) => {
   const raw = body ? JSON.stringify(body) : '';
   const ts = o.ts ?? String(Date.now() + seq++); // horário único: chamadas iguais no mesmo ms não viram repetição
-  const r = request(app)[method === 'GET' ? 'get' : 'post'](BASE + path)
+  const r = request(app)[method.toLowerCase() as 'get' | 'post' | 'patch'](BASE + path)
     .set('x-fuse-timestamp', ts).set('x-fuse-signature', signFuse(o.key ?? KEY, ts, method, BASE + path, raw));
   return raw ? r.set('content-type', 'application/json').send(raw) : r;
 };
@@ -36,6 +36,19 @@ describe('fuse-admin', () => {
     const body = { action: 'unblock', reason: 'x', actor: 'y' };
     expect((await call('POST', `/users/${owner}/actions`, body, { ts })).status).toBe(200);
     expect((await call('POST', `/users/${owner}/actions`, body, { ts })).status).toBe(401);
+  });
+
+it('super admin: usa as rotas de /admin só com assinatura', async () => {
+    const root = await prisma.user.create({ data: { name: 'Root', email: `root-${Date.now()}@fuse.test`, role: 'SUPERADMIN' } });
+    try {
+      expect((await request(app).get(`${BASE}/internal/admin/stats`)).status).toBe(401);
+      expect((await call('GET', '/internal/admin/stats')).body).toHaveProperty('activeRestaurants');
+      expect((await call('GET', `/internal/admin/billing/${a.r.id}`)).body.restaurantId).toBe(a.r.id);
+      const r = await call('PATCH', `/internal/admin/restaurants/${a.r.id}`, { name: 'Pelo painel' });
+      expect([r.status, r.body.name]).toEqual([200, 'Pelo painel']);
+      const bad = await call('PATCH', `/internal/admin/restaurants/${a.r.id}`, { plan: 'X' });
+      expect([bad.status, bad.body.error.code]).toEqual([400, 'VALIDATION']);
+    } finally { await prisma.user.delete({ where: { id: root.id } }); }
   });
 
   it('capacidades, saúde e métricas', async () => {

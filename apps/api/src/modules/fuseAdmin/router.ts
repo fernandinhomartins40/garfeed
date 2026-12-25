@@ -12,6 +12,8 @@ import { mailConfigured, sendMail } from '../../lib/mailer';
 import { menuChanged } from '../../lib/menuCache';
 import { issuePasswordLink } from '../../lib/passwordTokens';
 import { prisma } from '../../lib/prisma';
+import { router as adminRouter } from '../admin/router';
+import { adminRouter as billingRouter } from '../billing/router';
 
 const WINDOW_MS = 5 * 60_000;
 const DAY_MS = 86_400_000;
@@ -36,7 +38,7 @@ const verify: RequestHandler = (req, _res, next) => {
   const want = signFuse(key, ts, req.method, req.originalUrl, raw);
   const got = Buffer.from(req.get('x-fuse-signature') ?? '');
   if (got.length !== want.length || !timingSafeEqual(got, Buffer.from(want))) throw new FuseError(401, 'Assinatura inválida');
-  if (req.method === 'POST') {
+  if (req.method !== 'GET') {
     for (const [s, until] of used) if (until < Date.now()) used.delete(s);
     if (used.has(want)) throw new FuseError(401, 'Chamada repetida');
     used.set(want, Number(ts) + WINDOW_MS);
@@ -82,7 +84,7 @@ export const router = Router();
 router.use(express.raw({ type: () => true, limit: '100kb' }), verify);
 
 router.get('/capabilities', (_req, res) => {
-  res.json({ version: '1', app: 'garfeed', features: ['health', 'metrics', 'users', 'actions', 'billing'] });
+  res.json({ version: '1', app: 'garfeed', features: ['health', 'metrics', 'users', 'actions', 'billing', 'super_admin'] });
 });
 
 router.get('/health', async (_req, res) => {
@@ -177,10 +179,25 @@ router.get('/billing/subscriptions', async (req, res) => {
   res.json({ subscriptions });
 });
 
+// ---------- Super admin completo pelo painel: as mesmas rotas, regras e validações de /admin ----------
+const asPanelAdmin: RequestHandler = async (req, res, next) => {
+  if (req.body?.length) {
+    try { req.body = JSON.parse((req.body as Buffer).toString('utf8')); } catch { throw new FuseError(400, 'Corpo não é JSON válido'); }
+  } else req.body = {};
+  const admin = await prisma.user.findFirst({ where: { role: 'SUPERADMIN', active: true }, orderBy: { createdAt: 'asc' }, select: { id: true } });
+  if (!admin) throw new FuseError(503, 'Nenhum super admin ativo no Garfeed');
+  req.auth = { sub: admin.id, role: 'SUPERADMIN', restaurantId: null, sector: null };
+  if (req.method !== 'GET') res.on('finish', () => logger.info({ fuse: { method: req.method, path: req.originalUrl, status: res.statusCode, actor: req.get('x-fuse-actor')?.slice(0, 100) } }, 'fuse-admin: super admin'));
+  next();
+};
+router.use('/internal/admin/billing', asPanelAdmin, billingRouter);
+router.use('/internal/admin', asPanelAdmin, adminRouter);
+
 router.use((_req, _res, next) => next(new FuseError(404, 'Não encontrado')));
 
-const onError: ErrorRequestHandler = (err, _req, res, _next) => {
+const onError: ErrorRequestHandler = (err, req, res, next) => {
   if (err instanceof FuseError) { res.status(err.status).json({ error: err.message }); return; }
+  if (req.path.startsWith('/internal/')) { next(err); return; } // erros do admin seguem o tratamento do próprio app
   logger.error({ err }, 'fuse-admin');
   res.status(500).json({ error: 'Erro interno' });
 };
